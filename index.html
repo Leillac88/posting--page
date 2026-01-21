@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Post</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Simulador de Post</h1>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="titulo-formulario">
+            <h2 id="titulo-formulario">Criar novo post</h2>
+
+            <form id="form-post">
+                <div>
+                    <label for="titulo-post">Título</label>
+                    <input 
+                        type="text" 
+                        id="titulo-post" 
+                        name="titulo-post" 
+                        placeholder="Digite o título do post"
+                        required
+                    >
+                </div>
+
+                <div>
+                    <label for="conteudo-post">Conteúdo</label>
+                    <textarea 
+                        id="conteudo-post" 
+                        name="conteudo-post" 
+                        placeholder="Escreva seu conteúdo aqui..."
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit">Postar</button>
+            </form>
+        </section>
+
+        <section aria-labelledby="titulo-renderizado">
+            <h2 id="titulo-renderizado"></h2>
+            <p id="conteudo-renderizado"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto de Certificação • Consumo de API com JavaScript</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
